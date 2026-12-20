@@ -31,7 +31,7 @@
         {
             "idx": "C80",
             "title": "Differential Program Synthesis for Evolving High-Performance Kernels",
-            "authors": "Qi Zhan, <b>Xing Hu*</b>, Xin Xia, Shanping Li",
+            "authors": "Qi Zhan, <b>Xing Hu</b>, Xin Xia, Shanping Li",
             "venue": "49th International Conference on Software Engineering (ICSE 2027)",
             "status": "Accepted as a Full Paper"
         },
@@ -52,7 +52,7 @@
         {
             "idx": "C77",
             "title": "BOUND: Boundary-Oriented Model Editing for Package Hallucination",
-            "authors": "Shuhan Liu, Yukai Zhao, <b>Xing Hu*</b>, Kui Liu, Xiaohu Yang, Xin Xia",
+            "authors": "Shuhan Liu, Yukai Zhao, <b>Xing Hu</b>, Kui Liu, Xiaohu Yang, Xin Xia",
             "venue": "49th International Conference on Software Engineering (ICSE 2027)",
             "status": "Accepted as a Full Paper"
         },
