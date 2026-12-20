@@ -1,4 +1,69 @@
 {
+    "2027":[
+        {
+            "idx": "C84",
+            "title": "Beyond Full-Trajectory Imitation: Localized Expert Supervision for Issue Reproduction",
+            "authors": "Zirui Chen, Zhipeng Xue, Jiayuan Zhou, <b>Xing Hu*</b>, Xin Xia, Xiaohu Yang",
+            "venue": "International Conference on Learning Representations (ICLR 2027)",
+            "status": "Accepted as a Full Paper"
+        },
+        {
+            "idx": "C83",
+            "title": "ChunkOPD: Efficient Strict On-Policy Distillation via Chunk-Wise Execution",
+            "authors": "Huan Li, <b>Xing Hu*</b>, Xin Xia, Xinyu Wang",
+            "venue": "International Conference on Learning Representations (ICLR 2027)",
+            "status": "Accepted as a Full Paper"
+        },
+        {
+            "idx": "C82",
+            "title": "PRO-DIFF: Detecting Backdoor Triggers in Code LLMs via Memorization-Generalization Differences",
+            "authors": "Guang Yang, <b>Xing Hu*</b>, Xiang Chen, Yihong Dong, Xin Xia",
+            "venue": "49th International Conference on Software Engineering (ICSE 2027)",
+            "status": "Accepted as a Full Paper"
+        },
+        {
+            "idx": "C81",
+            "title": "From Hotspots to Code Edits: Profiling-Guided Agents for Repository Performance Optimization",
+            "authors": "Shichao Xue, Huan Li, <b>Xing Hu*</b>, Han Peng, Xin Xia",
+            "venue": "49th International Conference on Software Engineering (ICSE 2027)",
+            "status": "Accepted as a Full Paper"
+        },
+        {
+            "idx": "C80",
+            "title": "Differential Program Synthesis for Evolving High-Performance Kernels",
+            "authors": "Qi Zhan, <b>Xing Hu*</b>, Xin Xia, Shanping Li",
+            "venue": "49th International Conference on Software Engineering (ICSE 2027)",
+            "status": "Accepted as a Full Paper"
+        },
+        {
+            "idx": "C79",
+            "title": "4SafeR: Flow-Sensitive Suite Synthesis for the Soundness of Unsafe Rust",
+            "authors": "Huan Li, <b>Xing Hu*</b>, Xin Xia, Xinyu Wang",
+            "venue": "49th International Conference on Software Engineering (ICSE 2027)",
+            "status": "Accepted as a Full Paper"
+        },
+        {
+            "idx": "C78",
+            "title": "Bottleneck-Constrained Code Generation: Hard Profiling Gates for LLM GPU Kernel Optimization",
+            "authors": "Fanjing Luo, Siqi Wang, <b>Xing Hu*</b>, Xin Xia",
+            "venue": "49th International Conference on Software Engineering (ICSE 2027)",
+            "status": "Accepted as a Full Paper"
+        },
+        {
+            "idx": "C77",
+            "title": "BOUND: Boundary-Oriented Model Editing for Package Hallucination",
+            "authors": "Shuhan Liu, Yukai Zhao, <b>Xing Hu*</b>, Kui Liu, Xiaohu Yang, Xin Xia",
+            "venue": "49th International Conference on Software Engineering (ICSE 2027)",
+            "status": "Accepted as a Full Paper"
+        },
+        {
+            "idx": "C76",
+            "title": "LOREBench: A Repository-Level Code Generation Benchmark for Low-Resource Languages",
+            "authors": "Yue Zhang, Guang Yang, <b>Xing Hu*</b>, Xin Xia",
+            "venue": "49th International Conference on Software Engineering (ICSE 2027)",
+            "status": "Accepted as a Full Paper"
+        }
+    ],
     "2026":[
         {
             "idx": "C75",
