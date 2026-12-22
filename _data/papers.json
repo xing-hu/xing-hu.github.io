@@ -128,7 +128,8 @@
             "authors": "<a href='https://icsawyer.github.io/'>Junkai Chen</a>, Chengran Yang, <b>Xing Hu*</b>, Zhenhao Li, Xin Xia, David Lo",
             "venue": "Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering (ASE '26)",
             "status": "Accepted as a Full Paper",
-            "remark": "ACM SIGSOFT Distinguished Paper Award 🏅"
+            "remark": "ACM SIGSOFT Distinguished Paper Award 🏅",
+            "pdf": "assets/papers/ASE26AgentExecutor"
         },
         {
             "idx": "C71",
