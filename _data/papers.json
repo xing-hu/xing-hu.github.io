@@ -176,7 +176,8 @@
             "title": "An Empirical Study of Speculative Decoding on Software Engineering Tasks",
             "authors": "Yijia Li, <a href='https://icsawyer.github.io/'>Junkai Chen</a>, <b>Xing Hu*</b>, Xin Xia",
             "venue": "the 35th International Symposium on Software Testing and Analysis (ISSTA 2026)",
-            "status": "Accepted as a Full Paper"
+            "status": "Accepted as a Full Paper",
+            "pdf": "assets/papers/ISSTA26Speculative Decoding"
         },
         {
             "idx": "C64",
@@ -211,7 +212,8 @@
             "title": "Depradar: Agentic Coordination for Context-Aware Defect Impact Analysis in Deep Learning Libraries",
             "authors": "Yi Gao, <b>Xing Hu*</b>, Tongtong Xu, Jiali Zhao, Xiaohu Yang, Xin Xia",
             "venue": "48th International Conference on Software Engineering (ICSE 2026)",
-            "status": "Accepted as a Full Paper"
+            "status": "Accepted as a Full Paper",
+            "pdf": "assets/papers/ICSE26Depradar"
         },
         {
             "idx": "C59",
@@ -225,14 +227,16 @@
             "title": "CREME: Robustness Enhancement of Code LLMs via Layer-Aware Model Editing",
             "authors": "Shuhan Liu, <b>Xing Hu*</b>, Kerui Huang, Xiaohu Yang, David Lo, Xin Xia*",
             "venue": "48th International Conference on Software Engineering (ICSE 2026)",
-            "status": "Accepted as a Full Paper"
+            "status": "Accepted as a Full Paper",
+             "pdf": "assets/papers/ICSE26CREME"
         },
         {
             "idx": "C57",
             "title": "Diffploit: Facilitating Cross-Version Exploit Migration for Open Source Library Vulnerabilities",
             "authors": "Zirui Chen, Zhipeng Xue, Jiayuan Zhou, <b>Xing Hu*</b>, Xin Xia*, Xiaohu Yang",
             "venue": "48th International Conference on Software Engineering (ICSE 2026)",
-            "status": "Accepted as a Full Paper"
+            "status": "Accepted as a Full Paper",
+             "pdf": "assets/papers/ICSE26Diffploit"
         },
         {
             "idx": "C56",
