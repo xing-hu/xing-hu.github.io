@@ -265,7 +265,8 @@
             "title": "CATCODER: Repository-Level Code Generation with Relevant Code and Type Context",
             "authors": "Zhiyuan Pan, <b>Xing Hu*</b>, Xin Xia, Xiaohu Yang",
             "venue": "In ACM Transactions on Software Engineering and Methodology (TOSEM)",
-            "status": "Accepted as a Full Paper"
+            "status": "Accepted as a Full Paper",
+            "pdf": "assets/papers/TOSEM-CatCoder"
         },
         {
             "idx": "C55",
