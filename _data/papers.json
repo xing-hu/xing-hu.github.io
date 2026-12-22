@@ -119,7 +119,8 @@
             "title": " Bridging the Gap Between Intent and Impact: An Empirical Study of GPU Optimizations in Deep Learning Frameworks",
             "authors": "Siqi Wang, Fanjing Luo,<b>Xing Hu*</b>, Xingyu Wang*, Xin Xia",
             "venue": "Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering (ASE '26)",
-            "status": "Accepted as a Full Paper"
+            "status": "Accepted as a Full Paper",
+            "pdf": "assets/papers/ASE26GPU Optimizations"
         },
         {
             "idx": "C72",
@@ -134,7 +135,8 @@
             "title": "RACE-bench: A Reasoning-Augmented Benchmark for Repository-Level Code Agents on Feature Addition",
             "authors": "Shuhan Liu, Zhiyi Zhao, <b>Xing Hu*</b>, Kui Liu*, Xiaohu Yang, Xin Xia",
             "venue": "Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering (ASE '26)",
-            "status": "Accepted as a Full Paper"
+            "status": "Accepted as a Full Paper",
+            "pdf": "assets/papers/ASE26RACE-bench"
         },
         {
             "idx": "C70",
@@ -148,7 +150,8 @@
             "title": "EMERGE: Checking Implementation Equivalence for LLMs via Rule Synthesis",
             "authors": "Qi Zhan, <b>Xing Hu*</b>, Xin Xia, Shanping Li",
             "venue": "Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering (ASE '26)",
-            "status": "Accepted as a Full Paper"
+            "status": "Accepted as a Full Paper",
+            "pdf": "assets/papers/ASE26EMERGE"
         },
         {
             "idx": "C68",
@@ -162,7 +165,8 @@
             "title": "SWE-PDB: Teaching LLMs to Leverage Debugging Tools via Agentic Training",
             "authors": "Jiaxing Liu, <b>Xing Hu*</b>, Xin Xia*",
             "venue": "the 35th International Symposium on Software Testing and Analysis (ISSTA 2026)",
-            "status": "Accepted as a Full Paper"
+            "status": "Accepted as a Full Paper",
+            "pdf": "assets/papers/ISSTA26SWE-PDB"
         },
         {
             "idx": "C66",
@@ -253,7 +257,8 @@
             "title": "Assessing and Advancing Benchmarks for Evaluating Large Language Models in Software Engineering Tasks",
             "authors": "<b>Xing Hu</b>, Feifei Niu, <a href='https://icsawyer.github.io/'>Junkai Chen</a>, Xin Zhou, Junwei Zhang, Junda He, Xin Xia, David Lo",
             "venue": "In ACM Transactions on Software Engineering and Methodology (TOSEM)",
-            "status": "Accepted as a Full Paper"
+            "status": "Accepted as a Full Paper",
+            "pdf": "assets/papers/TOSEM-Benchmark"
         },
         {
             "idx": "J26",
