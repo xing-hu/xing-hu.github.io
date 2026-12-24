@@ -120,7 +120,7 @@
             "authors": "Siqi Wang, Fanjing Luo,<b>Xing Hu*</b>, Xingyu Wang*, Xin Xia",
             "venue": "Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering (ASE '26)",
             "status": "Accepted as a Full Paper",
-            "pdf": "assets/papers/ASE26GPU Optimizations"
+            "pdf": "assets/papers/ASE26GPU Optimizations.pdf"
         },
         {
             "idx": "C72",
@@ -129,7 +129,7 @@
             "venue": "Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering (ASE '26)",
             "status": "Accepted as a Full Paper",
             "remark": "ACM SIGSOFT Distinguished Paper Award 🏅",
-            "pdf": "assets/papers/ASE26AgentExecutor"
+            "pdf": "assets/papers/ASE26AgentExecutor.pdf"
         },
         {
             "idx": "C71",
@@ -137,7 +137,7 @@
             "authors": "Shuhan Liu, Zhiyi Zhao, <b>Xing Hu*</b>, Kui Liu*, Xiaohu Yang, Xin Xia",
             "venue": "Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering (ASE '26)",
             "status": "Accepted as a Full Paper",
-            "pdf": "assets/papers/ASE26RACE-bench"
+            "pdf": "assets/papers/ASE26RACE-bench.pdf"
         },
         {
             "idx": "C70",
@@ -152,7 +152,7 @@
             "authors": "Qi Zhan, <b>Xing Hu*</b>, Xin Xia, Shanping Li",
             "venue": "Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering (ASE '26)",
             "status": "Accepted as a Full Paper",
-            "pdf": "assets/papers/ASE26EMERGE"
+            "pdf": "assets/papers/ASE26EMERGE.pdf"
         },
         {
             "idx": "C68",
@@ -167,7 +167,7 @@
             "authors": "Jiaxing Liu, <b>Xing Hu*</b>, Xin Xia*",
             "venue": "the 35th International Symposium on Software Testing and Analysis (ISSTA 2026)",
             "status": "Accepted as a Full Paper",
-            "pdf": "assets/papers/ISSTA26SWE-PDB"
+            "pdf": "assets/papers/ISSTA26SWE-PDB.pdf"
         },
         {
             "idx": "C66",
@@ -182,7 +182,7 @@
             "authors": "Yijia Li, <a href='https://icsawyer.github.io/'>Junkai Chen</a>, <b>Xing Hu*</b>, Xin Xia",
             "venue": "the 35th International Symposium on Software Testing and Analysis (ISSTA 2026)",
             "status": "Accepted as a Full Paper",
-            "pdf": "assets/papers/ISSTA26Speculative Decoding"
+            "pdf": "assets/papers/ISSTA26Speculative Decoding.pdf"
         },
         {
             "idx": "C64",
@@ -218,7 +218,7 @@
             "authors": "Yi Gao, <b>Xing Hu*</b>, Tongtong Xu, Jiali Zhao, Xiaohu Yang, Xin Xia",
             "venue": "48th International Conference on Software Engineering (ICSE 2026)",
             "status": "Accepted as a Full Paper",
-            "pdf": "assets/papers/ICSE26Depradar"
+            "pdf": "assets/papers/ICSE26Depradar.pdf"
         },
         {
             "idx": "C59",
@@ -233,7 +233,7 @@
             "authors": "Shuhan Liu, <b>Xing Hu*</b>, Kerui Huang, Xiaohu Yang, David Lo, Xin Xia*",
             "venue": "48th International Conference on Software Engineering (ICSE 2026)",
             "status": "Accepted as a Full Paper",
-             "pdf": "assets/papers/ICSE26CREME"
+             "pdf": "assets/papers/ICSE26CREME.pdf"
         },
         {
             "idx": "C57",
@@ -241,7 +241,7 @@
             "authors": "Zirui Chen, Zhipeng Xue, Jiayuan Zhou, <b>Xing Hu*</b>, Xin Xia*, Xiaohu Yang",
             "venue": "48th International Conference on Software Engineering (ICSE 2026)",
             "status": "Accepted as a Full Paper",
-             "pdf": "assets/papers/ICSE26Diffploit"
+             "pdf": "assets/papers/ICSE26Diffploit.pdf"
         },
         {
             "idx": "C56",
@@ -259,7 +259,7 @@
             "authors": "<b>Xing Hu</b>, Feifei Niu, <a href='https://icsawyer.github.io/'>Junkai Chen</a>, Xin Zhou, Junwei Zhang, Junda He, Xin Xia, David Lo",
             "venue": "In ACM Transactions on Software Engineering and Methodology (TOSEM)",
             "status": "Accepted as a Full Paper",
-            "pdf": "assets/papers/TOSEM-Benchmark"
+            "pdf": "assets/papers/TOSEM-Benchmark.pdf"
         },
         {
             "idx": "J26",
@@ -267,7 +267,7 @@
             "authors": "Zhiyuan Pan, <b>Xing Hu*</b>, Xin Xia, Xiaohu Yang",
             "venue": "In ACM Transactions on Software Engineering and Methodology (TOSEM)",
             "status": "Accepted as a Full Paper",
-            "pdf": "assets/papers/TOSEM-CatCoder"
+            "pdf": "assets/papers/TOSEM-CatCoder.pdf"
         },
         {
             "idx": "C55",
